@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colores personalizados */
+  --color-bg: #0F1720;
+  --color-surface: #1A2535;
+  --color-footer: #131D2A;
+  --color-accent: #FFB347;
+  --color-text: #FFFFFF;
+  --color-muted: #94A3B8;
+  --color-on-accent: #0F1720;
+  --color-error: #FF6B6B;
+
+  /* Tipografía por defecto */
+  --font-sans: "Poppins", sans-serif;
+
+  /* Radios personalizados */
+  --radius-pill: 999px;
+  --radius-card: 20px;
+}
+@layer base {
+  body {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+  }
+}
